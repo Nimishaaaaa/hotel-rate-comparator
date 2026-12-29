@@ -1,0 +1,13 @@
+{
+  "name": "hotel-rate-comparator",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix mock-suppliers install && npm --prefix backend install && npm --prefix frontend install",
+    "temporal": "temporal server start-dev",
+    "mock": "npm --prefix mock-suppliers start",
+    "worker": "npm --prefix backend run worker",
+    "backend": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend run dev",
+    "test": "npm --prefix backend test"
+  }
+}

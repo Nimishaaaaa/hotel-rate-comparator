@@ -1,0 +1,29 @@
+{
+  "name": "backend",
+  "private": true,
+  "scripts": {
+    "start": "tsx src/api/server.ts",
+    "worker": "tsx src/temporal/worker.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand"
+  },
+  "dependencies": {
+    "@temporalio/activity": "^1.28.0",
+    "@temporalio/client": "^1.28.0",
+    "@temporalio/common": "^1.28.0",
+    "@temporalio/worker": "^1.28.0",
+    "@temporalio/workflow": "^1.28.0",
+    "express": "^5.3.0",
+    "hotel-rate-comparator": "file:.."
+  },
+  "devDependencies": {
+    "@temporalio/testing": "^1.28.0",
+    "@types/express": "^5.0.6",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.20.8",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.16",
+    "tsx": "^4.23.17",
+    "typescript": "^5.9.3"
+  }
+}
